@@ -1,12 +1,20 @@
-# Olá, me chamo Lucas Rodrigues, mas você pode me chamar de Lucão <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+# **Olá, eu sou Lucas Rodrigues! 👋**
 
--📚 Atualmente, estou cursando o 6° semestre da faculdade de Sistemas de Informação na UNISANTA.
+Desenvolvedor de Software | Educador Tecnológico | IA | Game Developer
 
--🖥 Estudo Sistemas de Informação na UNISANTA, onde busco aprimorar meus conhecimentos em tecnologia.
+### **👨🏻‍💻 Sobre mim**
 
--🎹 Além dos estudos, dedico parte do meu tempo ao piano, tocando casualmente por pura diversão.
+- 🎓 Bacharel em Sistemas de Informação pela UNISANTA.
+- 📚 Pós-graduando em IA para Devs pela FIAP.
+- 👨🏻‍🏫 Professor de Educação Tecnológica e mentor bicampeão da Olimpíada Brasileira de Robótica.
+- 🤖 Entusiasta de inteligência artificial, agentes inteligentes e tecnologias educacionais.
+- 🎮 Desenvolvedor independente de jogos.
+- 🎹 Pianista por hobby.
+- 🔬 Interessado em pesquisa científica, inovação e docência universitária.
 
--👨🏻‍🏫 Possuo experiência como educador de informática para alunos do 4° e 5° ano, incluindo crianças com necessidades especiais. Minha dedicação ao ensino abrange tanto aquelas com especificidades quanto aquelas sem necessidades especiais.
+### **🛠️ Technology Stack**
+
+Linguagens de programação
 
 ##### Technology Stack
 
