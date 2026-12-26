@@ -1,4 +1,4 @@
-# **Olá, eu sou Lucas Rodrigues! 👋**
+# **Olá, eu sou Lucas Rodrigues, conhecido como Lucão! 👋**
 
 Desenvolvedor de Software | Educador Tecnológico | IA | Game Developer
 
